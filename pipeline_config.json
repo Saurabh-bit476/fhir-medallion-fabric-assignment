@@ -1,0 +1,8 @@
+{
+  "base_url": "https://hapi.fhir.org/baseR4",
+  "resources": ["Patient", "Encounter", "Observation", "Condition"],
+  "start_date": "2026-12-08",
+  "end_date": "2026-12-11",
+  "page_size": 100,
+  "raw_base_path": "/lakehouse/default/Files/raw/fhir"
+}
